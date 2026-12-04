@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+*.key
+*.pem
+*.log
+node_modules/
+dist/
+.apex_backups/
+scratch/
